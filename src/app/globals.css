@@ -1,0 +1,80 @@
+/* Globales: importado en layout.tsx; tema vía data-theme en <html>. */
+
+@import "tailwindcss";
+
+/* Tokens Tailwind (defaults oscuros; light los redefine en @layer base). */
+@theme {
+  --color-bg: #0f0f12;
+  --color-surface: #18181c;
+  --color-surface-hover: #1e1e24;
+  --color-border: #2a2a32;
+  --color-text: #e8e8ed;
+  --color-muted: #9898a6;
+  --color-accent: #7c6ef6;
+  --color-accent-soft: rgb(124 110 246 / 0.15);
+  --color-success: #34d399;
+
+  /* Fuentes desde next/font (layout.tsx). */
+  --font-sans: var(--font-dm-sans), system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains-mono), ui-monospace, monospace;
+}
+
+/* Base: paletas dark/light (alineado con theme.ts / theme-init.js). */
+@layer base {
+  :root,
+  [data-theme="dark"] {
+    color-scheme: dark;
+    --color-bg: #0f0f12;
+    --color-surface: #18181c;
+    --color-surface-hover: #1e1e24;
+    --color-border: #2a2a32;
+    --color-text: #e8e8ed;
+    --color-muted: #9898a6;
+    --color-accent: #7c6ef6;
+    --color-accent-soft: rgb(124 110 246 / 0.15);
+    --color-success: #34d399;
+    --color-selection-bg: #6b5ce8;
+    --color-selection-fg: #ffffff;
+  }
+
+  [data-theme="light"] {
+    color-scheme: light;
+    --color-bg: #f4f4f8;
+    --color-surface: #ffffff;
+    --color-surface-hover: #ececf2;
+    --color-border: #d5d5de;
+    --color-text: #1a1a22;
+    --color-muted: #5c5c6a;
+    --color-accent: #5b4ee0;
+    --color-accent-soft: rgb(91 78 224 / 0.14);
+    --color-success: #059669;
+    --color-selection-bg: #4a3fd4;
+    --color-selection-fg: #ffffff;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--color-bg);
+  }
+
+  body {
+    min-height: 100vh;
+    font-family: var(--font-sans);
+    font-size: 1rem;
+    line-height: 1.5;
+    color: var(--color-text);
+    background-color: var(--color-bg);
+  }
+
+  ::selection,
+  ::-moz-selection {
+    background-color: var(--color-selection-bg);
+    color: var(--color-selection-fg);
+  }
+
+  /* Foco teclado global (nav/toggle/acordeón refinan el suyo). */
+  :focus-visible {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 2px;
+  }
+}
