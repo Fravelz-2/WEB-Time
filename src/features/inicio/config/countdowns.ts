@@ -7,9 +7,9 @@
 import { midnightInTimeZone } from "@/lib/dates";
 
 /** 19 de mayo de 2008 — mayor de edad en 2026 */
-const BIRTH_YEAR = 2008;
-const BIRTH_MONTH = 5; // 1–12 (mayo)
-const BIRTH_DAY = 19;
+export const BIRTH_YEAR = 2008;
+export const BIRTH_MONTH = 5; // 1–12 (mayo)
+export const BIRTH_DAY = 19;
 
 export type CountdownItem = {
   id: string;

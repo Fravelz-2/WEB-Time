@@ -4,11 +4,11 @@
 
 Reloj personal: cuentas atrás hacia fechas propias, Pomodoro, temporizadores y hora en varias zonas.
 
-| | |
-| --- | --- |
-| Autor | [Fravelz](https://github.com/FraVelz) |
+|          |                                       |
+| -------- | ------------------------------------- |
+| Autor    | [Fravelz](https://github.com/FraVelz) |
 | Licencia | Apache-2.0. Ver [LICENSE](./LICENSE). |
-| Sitio | https://web-time-cyan.vercel.app |
+| Sitio    | https://web-time-cyan.vercel.app      |
 
 ## Tecnologías
 

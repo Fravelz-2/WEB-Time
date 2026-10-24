@@ -4,11 +4,11 @@
 
 Personal clock: countdowns toward your own dates, a Pomodoro timer, custom timers, and time in several zones.
 
-| | |
-| --- | --- |
-| Autor | [Fravelz](https://github.com/FraVelz) |
+|          |                                       |
+| -------- | ------------------------------------- |
+| Autor    | [Fravelz](https://github.com/FraVelz) |
 | Licencia | Apache-2.0. See [LICENSE](./LICENSE). |
-| Sitio | https://web-time-cyan.vercel.app |
+| Sitio    | https://web-time-cyan.vercel.app      |
 
 ## Stack
 

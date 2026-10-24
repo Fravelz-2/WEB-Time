@@ -1,4 +1,5 @@
 import { InicioSection } from "@/features/inicio/components/InicioSection";
+import { LifeInWeeks } from "@/features/inicio/components/LifeInWeeks";
 import { InicioQuickLink } from "@/ui/InicioQuickLink";
 
 export default function InicioPage() {
@@ -28,6 +29,8 @@ export default function InicioPage() {
             <li>En mi instagram personal, estaré subiendo pruebas según los objetivos que vaya alcanzando.</li>
           </ul>
         </section>
+
+        <LifeInWeeks />
 
         <div className="flex flex-wrap gap-4">
           <InicioQuickLink href="/pomodoro">Ir a Pomodoro →</InicioQuickLink>
