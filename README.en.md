@@ -27,7 +27,7 @@ The site is at [web-time-cyan.vercel.app](https://web-time-cyan.vercel.app). Und
   </a>
 </p>
 
-## ✨ Features
+## Features
 
 - Countdowns, Pomodoro, timers, and the time in several zones.
 - A life-in-weeks grid, from 19 May 2008.
@@ -36,13 +36,13 @@ The site is at [web-time-cyan.vercel.app](https://web-time-cyan.vercel.app). Und
 > [!NOTE]
 > The grid still draws without Firebase. The status “Aún no hay señal” shows up when the variables are missing or there is no pulse yet.
 
-## 🛠️ Tech stack
+## Tech stack
 
 - **Next.js, React, and Tailwind** — the four screens.
 - **Firebase** — reads `proofOfLife/fravelz` in the `fravelz-web-time` project.
 - **pnpm** — install and scripts. The CI workflow uses pnpm 10 and Node 20.
 
-## 🚀 Quick start
+## Quick start
 
 ```bash
 cp .env.example .env.local
@@ -53,7 +53,7 @@ pnpm dev
 > [!IMPORTANT]
 > CI runs `pnpm lint`, `pnpm format:check`, `pnpm typecheck`, and `pnpm build`. There is no test script.
 
-## 📖 Usage
+## Usage
 
 Home, Pomodoro, Timer, and Time are the four routes. The grid sits under the countdowns.
 
@@ -65,13 +65,13 @@ When the signal exists, it confirms the current week and every week before it.
 > [!CAUTION]
 > Without a pulse, lived weeks are not confirmed at 100 %. This site does not write that signal. Jarvis does, with `/vivo`.
 
-## 🤝 Contributing
+## Contributing
 
 Repository by [FraVelz](https://github.com/FraVelz).
 
 > [!WARNING]
 > Do not commit `.env.local`. The tracked example is `.env.example`.
 
-## 📄 License
+## License
 
 Apache-2.0. The text is in [LICENSE](LICENSE).

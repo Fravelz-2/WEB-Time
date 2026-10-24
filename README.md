@@ -27,7 +27,7 @@ El sitio está en [web-time-cyan.vercel.app](https://web-time-cyan.vercel.app). 
   </a>
 </p>
 
-## ✨ Características
+## Características
 
 - Cuentas atrás, Pomodoro, temporizadores y hora en varias zonas.
 - Cuadrícula de la vida en semanas, desde el 19 de mayo de 2008.
@@ -36,13 +36,13 @@ El sitio está en [web-time-cyan.vercel.app](https://web-time-cyan.vercel.app). 
 > [!NOTE]
 > La cuadrícula se dibuja igual sin Firebase. El estado «Aún no hay señal» aparece cuando faltan las variables o todavía no hay pulso.
 
-## 🛠️ Tecnologías
+## Tecnologías
 
 - **Next.js, React y Tailwind** — las cuatro pantallas.
 - **Firebase** — lee `proofOfLife/fravelz` del proyecto `fravelz-web-time`.
 - **pnpm** — instalación y scripts. El workflow de CI usa pnpm 10 y Node 20.
 
-## 🚀 Inicio rápido
+## Inicio rápido
 
 ```bash
 cp .env.example .env.local
@@ -53,7 +53,7 @@ pnpm dev
 > [!IMPORTANT]
 > CI corre `pnpm lint`, `pnpm format:check`, `pnpm typecheck` y `pnpm build`. No hay script de pruebas.
 
-## 📖 Uso
+## Uso
 
 Inicio, Pomodoro, Temporizador y Hora son las cuatro rutas. La cuadrícula vive debajo de las cuentas atrás.
 
@@ -65,13 +65,13 @@ La señal, cuando existe, confirma la semana en curso y las anteriores.
 > [!CAUTION]
 > Sin pulso, las semanas vividas no quedan confirmadas al 100 %. Esa escritura no sale de esta web: la hace Jarvis con `/vivo`.
 
-## 🤝 Contribuir
+## Contribuir
 
 Repositorio de [FraVelz](https://github.com/FraVelz).
 
 > [!WARNING]
 > No subas `.env.local`. El ejemplo versionado es `.env.example`.
 
-## 📄 Licencia
+## Licencia
 
 Apache-2.0. El texto está en [LICENSE](LICENSE).
