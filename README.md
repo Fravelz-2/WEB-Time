@@ -1,36 +1,77 @@
-# WEB-Time
+<p align="center">
+  <a href="README.md">Español</a> · <a href="README.en.md">English</a>
+</p>
 
-[English version](./README.EN.md)
+<h1 align="center">WEB-Time</h1>
 
-Reloj personal: cuentas atrás hacia fechas propias, Pomodoro, temporizadores y hora en varias zonas.
+<p align="center">
+  <img src="public/screenshot.png" alt="Inicio de WEB-Time con una cuenta atrás" width="800">
+</p>
 
-|          |                                       |
-| -------- | ------------------------------------- |
-| Autor    | [Fravelz](https://github.com/FraVelz) |
-| Licencia | Apache-2.0. Ver [LICENSE](./LICENSE). |
-| Sitio    | https://web-time-cyan.vercel.app      |
+<p align="center">Reloj personal: cuentas atrás, Pomodoro, temporizadores y zonas horarias.</p>
 
-## Tecnologías
+El sitio está en [web-time-cyan.vercel.app](https://web-time-cyan.vercel.app). Bajo las cuentas atrás, Inicio muestra la vida en semanas. La señal de esa cuadrícula la escribe Jarvis y esta web solo la lee.
 
-- Next.js, React, TypeScript, Tailwind CSS
-- pnpm
+<p align="center">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/licencia-Apache--2.0-blue" alt="Licencia Apache 2.0"></a>
+  <a href="https://github.com/FraVelz/WEB-Time/actions/workflows/ci.yml"><img src="https://github.com/FraVelz/WEB-Time/actions/workflows/ci.yml/badge.svg" alt="Estado de CI"></a>
+</p>
 
-## Estructura base
+<p align="center">
+  <a href="https://skillicons.dev">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nextjs,react,ts,tailwind,firebase,pnpm&theme=dark&perline=6">
+      <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=nextjs,react,ts,tailwind,firebase,pnpm&theme=light&perline=6">
+      <img alt="Next.js, React, TypeScript, Tailwind, Firebase, pnpm" src="https://skillicons.dev/icons?i=nextjs,react,ts,tailwind,firebase,pnpm&perline=6">
+    </picture>
+  </a>
+</p>
 
-Esqueleto del repositorio. El contenido interno cambia; estas piezas se mantienen.
+## ✨ Características
 
-```text
-src/
-  app/          rutas
-  components/   interfaz
-  features/     reloj, cuentas atrás y temporizadores
-  lib/          tiempo
-public/         estáticos
-```
+- Cuentas atrás, Pomodoro, temporizadores y hora en varias zonas.
+- Cuadrícula de la vida en semanas, desde el 19 de mayo de 2008.
+- Licencia Apache-2.0. CI de lint, Prettier, tipos y build.
 
-## Puesta en marcha
+> [!NOTE]
+> La cuadrícula se dibuja igual sin Firebase. El estado «Aún no hay señal» aparece cuando faltan las variables o todavía no hay pulso.
+
+## 🛠️ Tecnologías
+
+- **Next.js, React y Tailwind** — las cuatro pantallas.
+- **Firebase** — lee `proofOfLife/fravelz` del proyecto `fravelz-web-time`.
+- **pnpm** — instalación y scripts. El workflow de CI usa pnpm 10 y Node 20.
+
+## 🚀 Inicio rápido
 
 ```bash
+cp .env.example .env.local
 pnpm install
 pnpm dev
 ```
+
+> [!IMPORTANT]
+> CI corre `pnpm lint`, `pnpm format:check`, `pnpm typecheck` y `pnpm build`. No hay script de pruebas.
+
+## 📖 Uso
+
+Inicio, Pomodoro, Temporizador y Hora son las cuatro rutas. La cuadrícula vive debajo de las cuentas atrás.
+
+> [!TIP]
+> `pnpm dev` basta para ver el reloj. Las cuatro claves de `.env.example` solo hacen falta para leer la señal de vida.
+
+La señal, cuando existe, confirma la semana en curso y las anteriores.
+
+> [!CAUTION]
+> Sin pulso, las semanas vividas no quedan confirmadas al 100 %. Esa escritura no sale de esta web: la hace Jarvis con `/vivo`.
+
+## 🤝 Contribuir
+
+Repositorio de [FraVelz](https://github.com/FraVelz).
+
+> [!WARNING]
+> No subas `.env.local`. El ejemplo versionado es `.env.example`.
+
+## 📄 Licencia
+
+Apache-2.0. El texto está en [LICENSE](LICENSE).
