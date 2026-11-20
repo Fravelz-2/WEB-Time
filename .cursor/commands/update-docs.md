@@ -41,7 +41,7 @@ Explorar el repo; **no** confiar solo en el README existente (está desactualiza
 | --------------------------------- | ------ | ------------------------------------------------------------------ |
 | `README.md`                       | ES     | Documentación principal                                            |
 | `README.EN.md`                    | EN     | Misma estructura y secciones que el README en español              |
-| `.cursor/commands/auto-commit.md` | ES     | Convenciones de commit (no duplicar en README salvo mención breve) |
+| `~/.cursor/commands/auto-commit.md` | ES     | Convenciones de commit (no duplicar en README salvo mención breve) |
 | `.cursor/update-docs.md`          | ES     | Este comando                                                       |
 
 No hay carpeta `docs/` hoy; no crear documentación nueva fuera de lo anterior **salvo** que el usuario lo pida.
@@ -149,12 +149,12 @@ Mantener el mismo orden en ambos idiomas:
 2. **Comparar** README ES y EN con la estructura real; anotar divergencias.
 3. **Actualizar** `README.md` primero.
 4. **Espejar** los mismos cambios en `README.EN.md` (traducción fiel, no resumen distinto).
-5. **No** modificar `.cursor/commands/auto-commit.md` salvo que el diff lo requiera explícitamente.
+5. **No** modificar `~/.cursor/commands/auto-commit.md` salvo que el diff lo requiera explícitamente.
 6. Si el usuario solo pidió “revisar”, devolver lista de desfases sin editar; si pidió “actualizar”, aplicar ediciones.
 
 ## Commits de documentación
 
-Si el usuario pide commit tras actualizar docs, usar `.cursor/commands/auto-commit.md`:
+Si el usuario pide commit tras actualizar docs, usar `~/.cursor/commands/auto-commit.md`:
 
 - Tipo `docs`, scope `readme` o `setup` según el bloque.
 - Formato lista si se tocan README ES, README EN y `.cursor/` a la vez.
