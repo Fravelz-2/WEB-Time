@@ -11,6 +11,7 @@ on:
       - "pnpm-workspace.yaml"
       - "next.config.*"
       - "tsconfig.json"
+      - "vitest.config.*"
       - "postcss.config.*"
       - "eslint.config.*"
       - ".prettierrc"
@@ -26,11 +27,13 @@ on:
       - "pnpm-workspace.yaml"
       - "next.config.*"
       - "tsconfig.json"
+      - "vitest.config.*"
       - "postcss.config.*"
       - "eslint.config.*"
       - ".prettierrc"
       - ".prettierignore"
       - ".github/workflows/**"
+  workflow_dispatch:
 
 concurrency:
   group: ci-${{ github.workflow }}-${{ github.ref }}
@@ -44,11 +47,11 @@ jobs:
 
       - uses: pnpm/action-setup@v4
         with:
-          version: 10
+          version: 11.1.1
 
       - uses: actions/setup-node@v4
         with:
-          node-version: "20"
+          node-version: "22"
           cache: "pnpm"
 
       - name: Install dependencies
@@ -57,11 +60,14 @@ jobs:
       - name: Lint
         run: pnpm run lint
 
+      - name: Typecheck
+        run: pnpm run typecheck
+
       - name: Prettier
         run: pnpm run format:check
 
-      - name: TypeScript
-        run: pnpm run typecheck
+      - name: Unit tests
+        run: pnpm run test
 
       - name: Build
         run: pnpm run build
