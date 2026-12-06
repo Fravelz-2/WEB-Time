@@ -10,6 +10,9 @@
 
 <p align="center">A personal clock: countdowns, Pomodoro, timers, and time zones.</p>
 
+> [!WARNING]
+> **Archived repository.** WEB-Time was merged into [`web-about-fravelz`](https://github.com/FraVelz/web-about-fravelz): the life-in-weeks grid lives in its "Life" section, and Pomodoro, timers, and time zones are under `/herramientas`. This repository is kept for reference only and no longer receives changes.
+
 The site is at [web-time-cyan.vercel.app](https://web-time-cyan.vercel.app). Under the countdowns, Home shows life in weeks. Jarvis writes that signal and this site only reads it.
 
 <p align="center">

@@ -10,6 +10,9 @@
 
 <p align="center">Reloj personal: cuentas atrás, Pomodoro, temporizadores y zonas horarias.</p>
 
+> [!WARNING]
+> **Repositorio archivado.** WEB-Time se unificó con [`web-about-fravelz`](https://github.com/FraVelz/web-about-fravelz): la cuadrícula de vida en semanas vive en su sección «Vida» y Pomodoro, temporizador y hora están en `/herramientas`. Este repositorio queda solo como referencia y ya no recibe cambios.
+
 El sitio está en [web-time-cyan.vercel.app](https://web-time-cyan.vercel.app). Bajo las cuentas atrás, Inicio muestra la vida en semanas. La señal de esa cuadrícula la escribe Jarvis y esta web solo la lee.
 
 <p align="center">
